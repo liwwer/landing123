@@ -1,0 +1,118 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand | О продукте</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Brand</a>
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О продукте</a></li>
+          <li><a href="pricing.html">Тарифы</a></li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню" type="button">
+        <span class="burger-box"><span class="burger-inner"></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">О продукте</p>
+        <h1>Система, которая помогает бизнесу расти без хаоса</h1>
+        <p>Brand объединяет задачи, процессы, коммуникацию и аналитику — чтобы команда работала организованно и двигалась к результату быстрее.</p>
+      </div>
+    </section>
+
+    <section class="about-stats">
+      <div class="container stats-grid">
+        <article class="stat-box reveal">
+          <strong>3x</strong>
+          <span>быстрее согласование задач</span>
+        </article>
+        <article class="stat-box reveal">
+          <strong>41%</strong>
+          <span>снижение потери времени</span>
+        </article>
+        <article class="stat-box reveal">
+          <strong>24/7</strong>
+          <span>доступность процессов</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-content">
+      <div class="container">
+        <div class="tabs">
+          <div class="tab-buttons">
+            <button class="tab-button active" type="button" data-tab="description">Описание</button>
+            <button class="tab-button" type="button" data-tab="benefits">Преимущества</button>
+            <button class="tab-button" type="button" data-tab="reviews">Результат</button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel active" id="description">
+              <p>Brand создан для компаний, которые хотят получить понятный и прозрачный рабочий процесс. Мы убираем хаос в задачах, собираем информацию в одном месте и делаем работу коммуникации проще.</p>
+            </div>
+
+            <div class="tab-panel" id="benefits">
+              <p>Команды получают понятную систему приоритета, одинаковые правила работы, удобные уведомления и быстрый доступ к данным. Это позволяет меньше тратить время на рутину и больше — на результат.</p>
+            </div>
+
+            <div class="tab-panel" id="reviews">
+              <p>Компании, которые внедрили Brand, отмечают рост дисциплины в работе, лучшее распределение задач и улучшение скорости принятия решений. Платформа помогает команде двигаться в одном направлении.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow">
+      <div class="container">
+        <p class="eyebrow">Как это помогает</p>
+        <h2 class="section-title">Что вы получаете</h2>
+        <div class="workflow-grid">
+          <article class="workflow-card reveal">
+            <span class="workflow-step">01</span>
+            <h3>Прозрачность</h3>
+            <p>Всё видно: кто отвечает, что в работе и какие задачи критичны в данный момент.</p>
+          </article>
+          <article class="workflow-card reveal">
+            <span class="workflow-step">02</span>
+            <h3>Скорость</h3>
+            <p>Ускоряйте процессы благодаря понятной структуре и автоматизации рутинных действий.</p>
+          </article>
+          <article class="workflow-card reveal">
+            <span class="workflow-step">03</span>
+            <h3>Контроль</h3>
+            <p>Следите за прогрессом, удерживайте фокус на приоритетах и своевременно реагируйте на изменения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Brand — Все права защищены</p>
+      <nav aria-label="Подвал">
+        <ul class="footer-nav">
+          <li><a href="#">Политика</a></li>
+          <li><a href="#">Поддержка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

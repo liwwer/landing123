@@ -1,0 +1,98 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand | Контакты</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Brand</a>
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О продукте</a></li>
+          <li><a href="pricing.html">Тарифы</a></li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню" type="button">
+        <span class="burger-box"><span class="burger-inner"></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-wrap">
+          <div class="contact-copy">
+            <p class="eyebrow">Свяжитесь с нами</p>
+            <h2>Начнем работу вместе</h2>
+            <p>Расскажите, что вы хотите автоматизировать, и мы подберем подходящее решение.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span>Email</span>
+                <strong>hello@brand.com</strong>
+              </div>
+              <div class="contact-item">
+                <span>Телефон</span>
+                <strong>+380 676767676</strong>
+              </div>
+              <div class="contact-item">
+                <span>Ответ в течение</span>
+                <strong>1 рабочего дня</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <label>
+              <span>Имя</span>
+              <input type="text" name="name" placeholder="Ваше имя" required />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="hello@mail.com" required />
+            </label>
+
+            <label>
+              <span>Сообщение</span>
+              <textarea name="message" rows="4" placeholder="Расскажите о проекте" required></textarea>
+            </label>
+
+            <button class="btn" type="submit">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Brand — Все права защищены</p>
+      <nav aria-label="Подвал">
+        <ul class="footer-nav">
+          <li><a href="#">Политика</a></li>
+          <li><a href="#">Поддержка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="overlay" class="overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" aria-label="Закрыть">×</button>
+      <h3 id="modal-title">Спасибо!</h3>
+      <p>Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.</p>
+      <p><button class="btn" id="modal-ok" type="button">Ок</button></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
